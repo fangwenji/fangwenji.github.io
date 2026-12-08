@@ -65,7 +65,7 @@ experience:
     summary: |
       - Mentor: [Peichen Xie](https://www.microsoft.com/en-us/research/people/peichenxie/)
       - Manager: [Dr. Fan Yang](https://fanyangcs.github.io/)
-      - Topic: Formal verification (Lean 4) for hardware circuits and AI systems
+      - Topic: Formal verification (Lean 4) for hardware circuits and AI systems [[LeanHardware]](https://arxiv.org/abs/2612.05355)
   - role: Research Intern
     org: NVIDIA (Design Automation Research Group)
     url: https://research.nvidia.com/labs/electronic-design-automation/

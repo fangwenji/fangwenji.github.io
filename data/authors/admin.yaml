@@ -16,7 +16,7 @@ bio: |
   
   My research focuses on AI for Electronic Design Automation (EDA), with the goal of advancing AI-driven paradigms for VLSI design and verification. I have published 10+ first-author papers in leading EDA and AI venues, including DAC, ICCAD, ASP-DAC, TCAD, and ICLR.
   
-  I received the inaugural LLM-Aided Design Fellowship and the 2nd Place Award in the ACM SIGDA Student Research Competition. Beyond academia, I have gained industry experience through my internship at NVIDIA Research and Peng Cheng Laboratory.
+  I received the inaugural LLM-Aided Design Fellowship and the 2nd Place Award in the ACM SIGDA Student Research Competition. Beyond academia, I have gained industry experience through internships at NVIDIA Research, Microsoft Research, and Peng Cheng Laboratory.
 affiliations:
   - name: HKUST
     url: https://hkust.edu.hk/
@@ -31,9 +31,9 @@ links:
   - icon: brands/github
     url: https://github.com/fangwenji
 interests:
-  - AI for EDA/Chip Design
+  - AI for Chip Design/EDA
   - VLSI Design and Verification
-  - AI (Multimodal/LLM/Agent)
+  - Multimodal Models, LLMs and Agents
   - Formal Methods
 education:
   - degree: Ph.D. Electronic and Computer Engineering
@@ -84,7 +84,7 @@ experience:
     end: 2022-08-01
     summary: |
       - Advisor: [Prof. Hongce Zhang](https://hongcezh.people.ust.hk/)
-      - Developed an symbolic simulator for CPU formal verification [[WASIM (TACAS'23)]](https://link.springer.com/chapter/10.1007/978-3-031-30820-8_2)
+      - Developed a symbolic simulator for CPU formal verification [[WASIM (TACAS'23)]](https://link.springer.com/chapter/10.1007/978-3-031-30820-8_2)
   - role: VLSI Physical Design Intern
     org: Peng Cheng Laboratory
     url: https://www.pcl.ac.cn/

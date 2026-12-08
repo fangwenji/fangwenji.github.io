@@ -1,0 +1,11 @@
+{{ define "main" }}
+  {{ partial "landing_page.html" . }}
+  <div id="academic-home">
+    {{ partial "profile/publications" . }}
+    {{ partial "profile/background" . }}
+    <a class="back-top" href="#top">Back to top ↑</a>
+  </div>
+  {{ with resources.Get "js/profile.js" | fingerprint }}
+    <script src="{{ .RelPermalink }}" defer></script>
+  {{ end }}
+{{ end }}

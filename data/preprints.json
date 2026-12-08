@@ -1,0 +1,39 @@
+[
+  {
+    "title": "LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4",
+    "venue": "arXiv · Dec 2026",
+    "authors": [
+      "Wenji Fang*",
+      "Ziyi Yang*",
+      "Peichen Xie",
+      "Xian Zhang",
+      "Ruize Tang",
+      "Tianyu Chen",
+      "Fan Yang",
+      "Jing Wang",
+      "Yao Lu",
+      "Mengming Li",
+      "Wenkai Li",
+      "Zhiyuan Yan",
+      "Hongce Zhang",
+      "Zhiyao Xie"
+    ],
+    "url": "https://arxiv.org/abs/2612.05355",
+    "pdf": "https://arxiv.org/pdf/2612.05355",
+    "figure": "lean"
+  },
+  {
+    "title": "CircuitProver: Agentic Lean 4 Theorem Proving with Reusable Circuit Proof Library for Hardware Verification",
+    "venue": "arXiv · Jul 2026",
+    "authors": [
+      "Ziyi Yang*",
+      "Wenji Fang*",
+      "Chen Chen",
+      "Zhiyao Xie",
+      "Hongce Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2607.27259",
+    "pdf": "https://arxiv.org/pdf/2607.27259",
+    "figure": "prover"
+  }
+]

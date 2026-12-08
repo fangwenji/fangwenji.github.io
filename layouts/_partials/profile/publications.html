@@ -1,0 +1,48 @@
+{{ $papers := where (where site.RegularPages "Section" "publication") "Params.featured" true }}
+{{ $years := $papers.ByDate.Reverse.GroupByDate "2006" }}
+<section class="wrap" id="publication">
+  <div class="title">
+    <h2>Publications</h2>
+    <a class="more" href="{{ "publication/" | relURL }}">All publications {{ partial "profile/icon" "arrow" }}</a>
+  </div>
+  <p class="note">Preprints and first-author papers, including shared first authorship. An asterisk denotes equal contribution.</p>
+  <div class="filters" role="group" aria-label="Filter publications" hidden>
+    <button data-year="All" aria-pressed="true">All</button>
+    {{ with site.Data.preprints }}<button data-year="Preprints" aria-pressed="false">Preprints</button>{{ end }}
+    {{ range $years }}<button data-year="{{ .Key }}" aria-pressed="false">{{ .Key }}</button>{{ end }}
+  </div>
+  {{ with site.Data.preprints }}
+    <div class="year" data-group="Preprints">
+      <h3>Preprints</h3>
+      {{ range . }}
+        {{ partial "profile/paper" (dict "title" .title "url" .url "venue" .venue "authors" .authors "figure" .figure "links" (slice (dict "type" "pdf" "url" .pdf))) }}
+      {{ end }}
+    </div>
+  {{ end }}
+  {{ range $years }}
+    <div class="year" data-group="{{ .Key }}">
+      <h3>{{ .Key }}</h3>
+      {{ range .Pages }}
+        {{ $page := . }}
+        {{ $venue := .Params.publication_short | default .Params.publication | default "" | replaceRE "(?i)^In +" "" | replaceRE "[*]" "" | plainify }}
+        {{ $links := slice }}
+        {{ range partial "functions/build_links" (dict "page" . "is_list" 1) }}
+          {{ if and (in .contexts "list") (ne .type "bibtex") .url }}
+            {{ $url := replace .url "arxiv.org/abs/" "arxiv.org/pdf/" }}
+            {{ if not (urls.Parse $url).Scheme }}
+              {{ with $page.Resources.GetMatch $url }}{{ $url = .RelPermalink }}{{ else }}{{ $url = $url | relURL }}{{ end }}
+            {{ end }}
+            {{ $links = $links | append (dict "type" (lower (.type | default "link")) "url" $url "order" (cond (eq .type "pdf") 0 1)) }}
+          {{ end }}
+        {{ end }}
+        {{ $figure := lower (path.Base (strings.TrimSuffix "/" .File.Dir)) }}
+        {{ partial "profile/paper" (dict "title" .Title "url" .RelPermalink "venue" $venue "authors" .Params.authors "figure" $figure "links" (sort $links "order")) }}
+      {{ end }}
+    </div>
+  {{ end }}
+  <dialog id="viewer" aria-labelledby="figure-caption">
+    <form method="dialog"><button aria-label="Close figure">×</button></form>
+    <img alt="">
+    <p id="figure-caption"></p>
+  </dialog>
+</section>

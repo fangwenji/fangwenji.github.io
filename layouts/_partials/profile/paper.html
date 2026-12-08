@@ -1,0 +1,29 @@
+<article class="paper">
+  <div class="venue">{{ .venue }}</div>
+  <div class="paperbody">
+    <h4><a href="{{ .url }}">{{ .title }}</a></h4>
+    <p>
+      {{- range $i, $raw := .authors -}}
+        {{- if $i }}, {{ end -}}
+        {{- $name := strings.TrimSpace (replaceRE "[#*]+$" "" $raw) -}}
+        {{- if in (slice "admin" "Wenji Fang") $name -}}<b>Wenji Fang</b>{{- else -}}{{ $name }}{{- end -}}
+        {{- if findRE "[#*]" $raw }}*{{ end -}}
+      {{- end -}}
+    </p>
+    <div class="resources">
+      {{ range .links }}
+        {{ $label := title .type }}
+        {{ if eq .type "pdf" }}{{ $label = cond (or (in .url "/pdf/") (in (lower .url) ".pdf")) "PDF" "Paper" }}{{ end }}
+        <a href="{{ .url }}">{{ partial "profile/icon" .type }}{{ $label }}</a>
+      {{ end }}
+    </div>
+  </div>
+  {{ $title := .title }}
+  {{ with resources.Get (printf "paper-figures/%s.webp" .figure) }}
+    {{ $small := .Fit "640x380 webp q90" }}
+    <a class="thumb" href="{{ .RelPermalink }}" aria-label="Enlarge {{ $title }} figure">
+      <img src="{{ $small.RelPermalink }}" alt="{{ $title }}" loading="lazy">
+      {{ partial "profile/icon" "zoom" }}
+    </a>
+  {{ end }}
+</article>

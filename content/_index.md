@@ -50,6 +50,11 @@ sections:
                       Self-improving agentic RTL optimization:
                       <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2604.14989">ICCAD'26</a>
                     </li>
+                    <li class="text-sm text-gray-700 dark:text-gray-300">
+                      Agentic hardware formal verification via Lean 4:
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2612.05355.14989">LeanHardware</a>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2607.27259.14989">CircuitProver</a>
+                    </li>
                   </ul>
                 </div>
                 <div>

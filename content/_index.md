@@ -52,8 +52,8 @@ sections:
                     </li>
                     <li class="text-sm text-gray-700 dark:text-gray-300">
                       Agentic hardware formal verification via Lean 4:
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2612.05355">LeanHardware</a>
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2607.27259">CircuitProver</a>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2612.05355">arXiv Dec '26</a>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2607.27259">arXiv Jul '26</a>
                     </li>
                   </ul>
                 </div>
@@ -73,14 +73,14 @@ sections:
                     </li>
                     <li class="text-sm text-gray-700 dark:text-gray-300">
                       LLM decoder:
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2605.27472">AssertLLM2 (ICCAD'26)</a>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2605.27472">ICCAD'26</a>
                       <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2402.00386">ASPDAC'25</a>
                       <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://zhiyaoxie.com/files/ICCAD24_OpenLLM.pdf">ICCAD'24</a>
                     </li>
                     <li class="text-sm text-gray-700 dark:text-gray-300">
                       Encoder–Decoder:
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2610.26432">E-Layout (ICCAD'26)</a>
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09485">GenEDA (ICCAD'25)</a>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2610.26432">ICCAD'26</a>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 ml-1 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09485">ICCAD'25</a>
                     </li>
                   </ul>
                 </div>
@@ -118,26 +118,40 @@ sections:
                   <ul class="mt-2 mb-0 space-y-1.5 list-disc pl-5 marker:text-primary-500 dark:marker:text-primary-400">
                     <li class="text-sm text-gray-700 dark:text-gray-300">
                       <span>RTL stage:</span>
-                      <span class="inline-flex flex-wrap items-center gap-x-1 gap-y-1 align-baseline">
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">MasterRTL</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://ieeexplore.ieee.org/abstract/document/10577671/">TCAD'24</a>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://ieeexplore.ieee.org/abstract/document/10323951">ICCAD'23</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">RTL-Timer</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://dl.acm.org/doi/abs/10.1145/3649329.3655671">DAC'24</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitEncoder</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://dl.acm.org/doi/abs/10.1145/3658617.3697597">ASPDAC'25</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitFusion</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://openreview.net/forum?id=rbnf7oe6JQ">ICLR'25</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">Dr. RTL</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2604.14989">ICCAD'26</a>
-                      </span>
+                      <ul class="mt-1 mb-0 space-y-1 list-disc pl-5">
+                        <li>
+                          <span>Prediction:</span>
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitFusion</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://openreview.net/forum?id=rbnf7oe6JQ">ICLR'25</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitEncoder</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://dl.acm.org/doi/abs/10.1145/3658617.3697597">ASPDAC'25</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">MasterRTL</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://ieeexplore.ieee.org/abstract/document/10577671/">TCAD'24</a>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://ieeexplore.ieee.org/abstract/document/10323951">ICCAD'23</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">RTL-Timer</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://dl.acm.org/doi/abs/10.1145/3649329.3655671">DAC'24</a>
+                        </li>
+                        <li>
+                          <span>Optimization:</span>
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">Dr. RTL</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2604.14989">ICCAD'26</a>
+                        </li>
+                      </ul>
                     </li>
                     <li class="text-sm text-gray-700 dark:text-gray-300">
-                      <span>Netlist/Layout stage:</span><br>
-                      <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">NetTAG</span>
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09260">DAC'25</a>,
-                      <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">E-Layout</span>
-                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2610.26432">ICCAD'26</a>
+                      <span>Netlist/Layout stage:</span>
+                      <ul class="mt-1 mb-0 space-y-1 list-disc pl-5">
+                        <li>
+                          <span>Prediction:</span>
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">NetTAG</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09260">DAC'25</a>
+                        </li>
+                        <li>
+                          <span>Optimization:</span>
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">E-Layout</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2610.26432">ICCAD'26</a>
+                        </li>
+                      </ul>
                     </li>
                   </ul>
                 </div>
@@ -145,38 +159,37 @@ sections:
                   <p class="m-0"><mark class="bg-yellow-100 dark:bg-yellow-300/15 text-gray-900 dark:text-yellow-100 px-1.5 py-0.5 rounded font-semibold">- Functionality: Correctness Verification</mark></p>
                   <ul class="mt-2 mb-0 space-y-1.5 list-disc pl-5 marker:text-primary-500 dark:marker:text-primary-400">
                     <li class="text-sm text-gray-700 dark:text-gray-300">
-                      <span>Hardware formal verification (Model Checking):</span>
-                      <span class="inline-flex flex-wrap items-center gap-x-1 gap-y-1 align-baseline">
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">AssertLLM2</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2605.27472">ICCAD'26</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">AssertLLM</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2402.00386">ASPDAC'25</a>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://zhiyaoxie.com/files/ICCAD24_OpenLLM.pdf">ICCAD'24</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">WASIM</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://link.springer.com/chapter/10.1007/978-3-031-30820-8_2">TACAS'23</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">r-map</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://ieeexplore.ieee.org/abstract/document/10178019/">TCAD'23</a>
-                      </span>
-                    </li>
-                    <li class="text-sm text-gray-700 dark:text-gray-300">
-                      <span>Hardware formal verification (Theorem Proving):</span>
-                      <span class="inline-flex flex-wrap items-center gap-x-1 gap-y-1 align-baseline">
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">LeanHardware</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2612.05355">arXiv</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitProver</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2607.27259">arXiv</a>
-                      </span>
+                      <span>Hardware formal verification:</span>
+                      <ul class="mt-1 mb-0 space-y-1 list-disc pl-5">
+                        <li>
+                          <span>Model Checking (MC):</span>
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">AssertLLM2</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2605.27472">ICCAD'26</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">AssertLLM</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2402.00386">ASPDAC'25</a>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://zhiyaoxie.com/files/ICCAD24_OpenLLM.pdf">ICCAD'24</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">r-map</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://ieeexplore.ieee.org/abstract/document/10178019/">TCAD'23</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">WASIM</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://link.springer.com/chapter/10.1007/978-3-031-30820-8_2">TACAS'23</a>
+                        </li>
+                        <li>
+                          <span>Theorem Proving (TP):</span>
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">LeanHardware</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2612.05355">arXiv</a>,
+                          <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitProver</span>
+                          <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2607.27259">arXiv</a>
+                        </li>
+                      </ul>
                     </li>
                     <li class="text-sm text-gray-700 dark:text-gray-300">
                       <span>Functional reasoning:</span>
-                      <span class="inline-flex flex-wrap items-center gap-x-1 gap-y-1 align-baseline">
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">NetTAG</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09260">DAC'25</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitEncoder</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://dl.acm.org/doi/abs/10.1145/3658617.3697597">ASPDAC'25</a><span>,</span>
-                        <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">GenEDA</span>
-                        <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09485">ICCAD'25</a>
-                      </span>
+                      <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">GenEDA</span>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09485">ICCAD'25</a>,
+                      <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">NetTAG</span>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://arxiv.org/abs/2504.09260">DAC'25</a>,
+                      <span class="font-medium text-gray-900 dark:text-gray-100 whitespace-nowrap">CircuitEncoder</span>
+                      <a class="inline-flex items-center whitespace-nowrap px-2 py-0.5 rounded-md text-xs font-medium bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 hover:bg-primary-100 dark:hover:bg-primary-900/60 no-underline transition-colors" href="https://dl.acm.org/doi/abs/10.1145/3658617.3697597">ASPDAC'25</a>
                     </li>
                   </ul>
                 </div>
